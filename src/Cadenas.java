@@ -1,0 +1,21 @@
+import java.util.Scanner;
+
+public class Cadenas {
+    public static void main(String[] args) {
+
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("Introduce tu nombre, porfavor");
+
+        String nombre = scanner.nextLine();
+
+        System.out.println("Hola " + nombre);
+
+        System.out.println("¿Cuántos años tienes?");
+
+        int edad = scanner.nextInt();
+
+        System.out.println(nombre + " tiene " + edad + " años");
+
+    }
+}
