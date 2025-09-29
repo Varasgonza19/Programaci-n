@@ -1,10 +1,9 @@
-package Ejercicios_2;
-
 public class Ejercicio_1 {
-    public static void main(String[] args) {
+    static void main() {
 
-        int A = 7;
+        int B = 7;
 
-        System.out.println("El número " + A + " es " + (A  >= 0 ? "positivo" : "negativo"));
+        System.out.println((B >= 0) ? " B es positivo" : "B es negative" );
+
     }
 }

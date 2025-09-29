@@ -1,17 +1,17 @@
-package Ejercicios_2;
-
 import java.util.Scanner;
 
 public class Ejercicio_3 {
-    public static void main(String[] args) {
+    static void main() {
 
         Scanner scanner = new Scanner(System.in);
 
-        System.out.println("Introduce tu nombre, porfavor");
-
+        System.out.print("Por favor, ingresa tu nombre: ");
         String nombre = scanner.nextLine();
 
-        System.out.println("Hola " + nombre);
+        System.out.println("Hola, " + nombre + "!");
+
+
+
 
     }
 }

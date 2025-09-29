@@ -1,14 +1,19 @@
-package Ejercicios_2;
-
 public class Ejercicio_2 {
-    public static void main(String[] args) {
+    static void main() {
 
-        int A = 10;
 
-        System.out.println("El número " + A + " es " + (A % 2 == 0 ? "par" : "impar"));
-        System.out.println("El número " + A + " es " + (A >= 0 ? "positivo" : "negativo"));
-        System.out.println("El número " + A + " es " + (A >= 100 ? "mayor que 100" : "menor que 100"));
-        System.out.println("El número " + A + " es " + (A % 5 == 0? "sí es múltiplo de 5" : "no es múltiplo de 5"));
-        System.out.println("El número " + A + " es " + (A % 10 == 0? "sí es múltiplo de 10" : "no es múltiplo de 10"));
+
+                int B = -5;
+
+                System.out.println((B >= 0) ? "B es positivo" : "B es negativo");
+                System.out.println((B % 2 == 0) ? "B es par" : "B es impar");
+                System.out.println((B % 5 == 0) ? "B es multiplo de 5" : "B no es multiplo de 5");
+                System.out.println((B % 10 == 0) ? "B es multiplo de 10" : "B no es multiplo de 10");
+                System.out.println((B > 100 ) ? "B es mayor q 100" : "B es menos q 100");
+
+        }
+
+
+
     }
-}
+
