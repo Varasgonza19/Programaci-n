@@ -1,5 +1,7 @@
+package Ejercicios_2;
+
 public class Ejercicio_1 {
-    static void main() {
+    public static void main(String[] a) {
 
         int B = 7;
 

@@ -1,7 +1,9 @@
+package Ejercicios_2;
+
 import java.util.Scanner;
 
 public class Ejercicio_3 {
-    static void main() {
+    public static void main(String[] a) {
 
         Scanner scanner = new Scanner(System.in);
 
